@@ -1,0 +1,25 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f1f5f3;
+  color: #173d35;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: #176b55;
+}
+
+input {
+  display: block;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+button {
+  font-size: 16px;
+  cursor: pointer;
+}
